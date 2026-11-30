@@ -61,6 +61,11 @@ by OBDb contributors, licensed under
 
 If you changed the signal definitions, say so, for example "Vehicle signal definitions adapted from the OBDb…". Signal definitions you change and share must also be shared under CC BY-SA 4.0. The rest of your app's code is not affected.
 
+## Sponsor the OBDb
+
+If you or your company make use of the OBDb, please check out the
+[OBDb sponsorships page](https://github.com/sponsors/OBDb).
+
 ## Get in touch
 
 The OBDb is sponsored by Clutch Engineering, the makers of
