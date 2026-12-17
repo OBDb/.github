@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="obdb-symbol-white.svg">
-    <img src="obdb-symbol-ink.svg" alt="OBDb" width="120">
+    <source media="(prefers-color-scheme: dark)" srcset="obdb-logo-white.svg">
+    <img src="obdb-logo-ink.svg" alt="OBDb" width="360">
   </picture>
 </p>
 
