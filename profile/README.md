@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="obdb-symbol-white.svg">
+    <img src="obdb-symbol-ink.svg" alt="OBDb" width="120">
+  </picture>
+</p>
+
 # Welcome to the OBD database (OBDb)
 
 > [!IMPORTANT]
