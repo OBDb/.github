@@ -108,8 +108,9 @@ Ask in the [Pelican Discord](https://discord.gg/AdJNJqF5vC), where OBDb work is 
 
 ## Get in touch
 
-Clutch Engineering sponsors the OBDb. To work on the OBDb or use its data, register by
-email at obdb@clutch.engineering:
+The OBDb is sponsored by Clutch Engineering, the maker of
+[Pelican](https://pelican.clutch.engineering). To work on the OBDb or use its data,
+register by email at obdb@clutch.engineering:
 
 - Say who you are, what you're building and which vehicles it covers. For a product,
   please write before the launch.
